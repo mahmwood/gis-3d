@@ -378,7 +378,7 @@ function OverviewPage() {
                 <p className="text-sm text-gray-600 dark:text-gray-400">إجمالي العائلات</p>
                 <p className="text-2xl font-bold text-purple-600">{stats.total_families}</p>
               </div>
-              <Family className="w-8 h-8 text-purple-600" />
+              <UserCheck className="w-8 h-8 text-purple-600" />
             </div>
           </CardContent>
         </Card>

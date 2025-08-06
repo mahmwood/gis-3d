@@ -25,7 +25,7 @@ import {
   ExternalLink,
   Building2,
   UserPlus,
-  Family,
+  UserCheck,
   AlertCircle
 } from 'lucide-react';
 

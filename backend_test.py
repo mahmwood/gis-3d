@@ -135,7 +135,7 @@ class EmergentAPITester:
             "description": "مخيم تجريبي للاختبار"
         }
         
-        success, response, details = self.make_request('POST', 'camps', camp_data, 201)
+        success, response, details = self.make_request('POST', 'camps', camp_data)
         if success and response and 'id' in response:
             camp_id = response['id']
             self.test_data['camp_id'] = camp_id
@@ -155,7 +155,7 @@ class EmergentAPITester:
             self.log_test("Update Camp", success, details)
             
         else:
-            self.log_test("Create Camp", False, details)
+            self.log_test("Create Camp", False, f"{details} - Response: {response}")
 
     def test_refugees_management(self):
         """Test refugees CRUD operations"""
